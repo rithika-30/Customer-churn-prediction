@@ -1,0 +1,7 @@
+pandas
+numpy
+mathplotlib
+scikit-learn
+seaborn
+streamlit
+flask
